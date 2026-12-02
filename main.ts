@@ -2,7 +2,7 @@
 // directory and writes dossier.json with buildDossier from vendor/makefun-game.ts.
 // Node 22 standard library only; no network, no install, deterministic output.
 
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
@@ -18,8 +18,13 @@ const shotsDir = join(repoRoot, 'screenshots');
 if (!existsSync(gameDir)) throw new Error('main.ts: game/ is missing from the repository');
 if (!existsSync(shotsDir)) throw new Error('main.ts: screenshots/ is missing from the repository');
 
-rmSync(outputDir, { recursive: true, force: true });
-mkdirSync(outputDir, { recursive: true });
+// The grader mounts the output dir itself (it cannot be removed, renamed or
+// chmodded — rmSync on it fails with EACCES). Clear only the entries inside
+// it, and create the dir itself only if it does not exist yet.
+if (!existsSync(outputDir)) mkdirSync(outputDir, { recursive: true });
+for (const entry of readdirSync(outputDir)) {
+  rmSync(join(outputDir, entry), { recursive: true, force: true });
+}
 
 cpSync(gameDir, join(outputDir, 'game'), { recursive: true });
 cpSync(shotsDir, join(outputDir, 'screenshots'), { recursive: true });
