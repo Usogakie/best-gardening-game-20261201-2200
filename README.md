@@ -1,5 +1,10 @@
 # EMBERBROOK GARDEN: 12 crops, 4 seasons, 9 beds, 6 tools, 20 feats
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Usogakie/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Usogakie/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
+
 Grow Marigold Hollow from first sprout to harvest festival, as Bramble — keeper
 of the garden in the valley of Emberbrook. Plant 12 crops on 9 beds, keep the
 soil wet, mind the seasons, sell the harvest, and chase 20 feats.
@@ -60,3 +65,7 @@ a browser, staged through `?scene=cover|watering|harvest|calendar`.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=nc97zkkt&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
