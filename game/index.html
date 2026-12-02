@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberbrook Garden — Marigold Hollow</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #22461f;
+    overflow: hidden;
+    height: 100%;
+  }
+  #garden-canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    margin: 0 auto;
+    cursor: none;
+    background: #8fbf6a;
+  }
+  #fallback {
+    color: #ffe9a8;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding: 40px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="garden-canvas" width="1280" height="720"></canvas>
+<p id="fallback">Emberbrook Garden needs JavaScript to grow. Please enable it and reload.</p>
+<script>
+  document.getElementById('fallback').style.display = 'none';
+</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
